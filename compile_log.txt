@@ -1,0 +1,539 @@
+﻿node.exe : [31m[1mE
+rror[22m[39m [31m
+[1mHH606:[22m[39m 
+The project cannot 
+be compiled, see 
+reasons below.
+At line:1 char:1
++ & "C:\nvm4w\nodejs/
+node.exe" "C:\nvm4w\n
+odejs/node_modules/np
+m/bin/np ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: ([31m[   
+ 1mError... reas    
+ons below.:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+
+The Solidity version 
+pragma statement in 
+these files doesn't 
+match any of the 
+configured compilers 
+in your config. 
+Change the pragma or 
+configure additional 
+compiler versions in 
+your hardhat config.
+
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorVotes.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorVotesQuorumF
+raction.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorVotesSuperQu
+orumFraction.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorSuperQuorum.
+sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/Governor.s
+ol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/cryptography/si
+gners/MultiSignerERC7
+913.sol (^0.8.26)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/cryptography/si
+gners/MultiSignerERC7
+913Weighted.sol 
+(^0.8.26)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorNoncesKeyed.
+sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/cryptography/Si
+gnatureChecker.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/cryptography/si
+gners/SignerERC7913.s
+ol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/Bytes.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/CAIP2.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/CAIP10.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+account/extensions/dr
+aft-AccountERC7579.so
+l (^0.8.26)
+  * contracts/lib/@op
+enzeppelin/contracts/
+account/extensions/dr
+aft-AccountERC7579Hoo
+ked.sol (^0.8.26)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorCountingOver
+ridable.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+token/ERC20/extension
+s/draft-ERC20Temporar
+yApproval.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/TransientSlot.s
+ol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/ReentrancyGuard
+Transient.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/transparent/Pro
+xyAdmin.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/transparent/Tra
+nsparentUpgradeablePr
+oxy.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/ERC1967/ERC1967
+Utils.sol (^0.8.21)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/utils/UUPSUpgra
+deable.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/beacon/BeaconPr
+oxy.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/ERC1967/ERC1967
+Proxy.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorTimelockCont
+rol.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorTimelockAcce
+ss.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorTimelockComp
+ound.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorPreventLateQ
+uorum.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorCountingFrac
+tional.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorCountingSimp
+le.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorStorage.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorSettings.sol
+ (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorSequentialPr
+oposalId.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorProposalGuar
+dian.sol (^0.8.24)
+
+These files and its 
+dependencies cannot 
+be compiled with 
+your config. This 
+can happen because 
+they have 
+incompatible 
+Solidity pragmas, or 
+don't match any of 
+your configured 
+Solidity compilers.
+
+  * contracts/CryptoV
+enturesDAO.sol
+
+To learn more, run 
+the command again 
+with --verbose
+
+Read about compiler 
+configuration at http
+s://v2.hardhat.org/co
+nfig
+
+
+HardhatError: HH606: 
+The project cannot 
+be compiled, see 
+reasons below.
+
+The Solidity version 
+pragma statement in 
+these files doesn't 
+match any of the 
+configured compilers 
+in your config. 
+Change the pragma or 
+configure additional 
+compiler versions in 
+your hardhat config.
+
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorVotes.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorVotesQuorumF
+raction.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorVotesSuperQu
+orumFraction.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorSuperQuorum.
+sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/Governor.s
+ol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/cryptography/si
+gners/MultiSignerERC7
+913.sol (^0.8.26)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/cryptography/si
+gners/MultiSignerERC7
+913Weighted.sol 
+(^0.8.26)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorNoncesKeyed.
+sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/cryptography/Si
+gnatureChecker.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/cryptography/si
+gners/SignerERC7913.s
+ol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/Bytes.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/CAIP2.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/CAIP10.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+account/extensions/dr
+aft-AccountERC7579.so
+l (^0.8.26)
+  * contracts/lib/@op
+enzeppelin/contracts/
+account/extensions/dr
+aft-AccountERC7579Hoo
+ked.sol (^0.8.26)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorCountingOver
+ridable.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+token/ERC20/extension
+s/draft-ERC20Temporar
+yApproval.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/TransientSlot.s
+ol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+utils/ReentrancyGuard
+Transient.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/transparent/Pro
+xyAdmin.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/transparent/Tra
+nsparentUpgradeablePr
+oxy.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/ERC1967/ERC1967
+Utils.sol (^0.8.21)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/utils/UUPSUpgra
+deable.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/beacon/BeaconPr
+oxy.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+proxy/ERC1967/ERC1967
+Proxy.sol (^0.8.22)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorTimelockCont
+rol.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorTimelockAcce
+ss.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorTimelockComp
+ound.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorPreventLateQ
+uorum.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorCountingFrac
+tional.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorCountingSimp
+le.sol (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorStorage.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorSettings.sol
+ (^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorSequentialPr
+oposalId.sol 
+(^0.8.24)
+  * contracts/lib/@op
+enzeppelin/contracts/
+governance/extensions
+/GovernorProposalGuar
+dian.sol (^0.8.24)
+
+These files and its 
+dependencies cannot 
+be compiled with 
+your config. This 
+can happen because 
+they have 
+incompatible 
+Solidity pragmas, or 
+don't match any of 
+your configured 
+Solidity compilers.
+
+  * contracts/CryptoV
+enturesDAO.sol
+
+To learn more, run 
+the command again 
+with --verbose
+
+Read about compiler 
+configuration at http
+s://v2.hardhat.org/co
+nfig
+
+    at SimpleTaskDefi
+nition.action (C:\Use
+rs\mahar\OneDrive\Des
+ktop\partnr\Decentral
+ized Investment Fund 
+Governance System\nod
+e_modules\hardhat\src
+\builtin-tasks\compil
+e.ts:1093:15)
+    at Environment._r
+unTaskDefinition (C:\
+Users\mahar\OneDrive\
+Desktop\partnr\Decent
+ralized Investment 
+Fund Governance Syste
+m\node_modules\hardha
+t\src\internal\core\r
+untime-environment.ts
+:351:14)
+    at 
+Environment.run (C:\U
+sers\mahar\OneDrive\D
+esktop\partnr\Decentr
+alized Investment 
+Fund Governance Syste
+m\node_modules\hardha
+t\src\internal\core\r
+untime-environment.ts
+:184:14)
+    at SimpleTaskDefi
+nition.action (C:\Use
+rs\mahar\OneDrive\Des
+ktop\partnr\Decentral
+ized Investment Fund 
+Governance System\nod
+e_modules\hardhat\src
+\builtin-tasks\compil
+e.ts:1415:7)
+    at Environment._r
+unTaskDefinition (C:\
+Users\mahar\OneDrive\
+Desktop\partnr\Decent
+ralized Investment 
+Fund Governance Syste
+m\node_modules\hardha
+t\src\internal\core\r
+untime-environment.ts
+:351:14)
+    at 
+Environment.run (C:\U
+sers\mahar\OneDrive\D
+esktop\partnr\Decentr
+alized Investment 
+Fund Governance Syste
+m\node_modules\hardha
+t\src\internal\core\r
+untime-environment.ts
+:184:14)
+    at SimpleTaskDefi
+nition.action (C:\Use
+rs\mahar\OneDrive\Des
+ktop\partnr\Decentral
+ized Investment Fund 
+Governance System\nod
+e_modules\hardhat\src
+\builtin-tasks\compil
+e.ts:1513:7)
+    at Environment._r
+unTaskDefinition (C:\
+Users\mahar\OneDrive\
+Desktop\partnr\Decent
+ralized Investment 
+Fund Governance Syste
+m\node_modules\hardha
+t\src\internal\core\r
+untime-environment.ts
+:351:14)
+    at OverriddenTask
+Definition._action (C
+:\Users\mahar\OneDriv
+e\Desktop\partnr\Dece
+ntralized Investment 
+Fund Governance Syste
+m\node_modules\@typec
+hain\hardhat\src\inde
+x.ts:23:5)
+    at Environment._r
+unTaskDefinition (C:\
+Users\mahar\OneDrive\
+Desktop\partnr\Decent
+ralized Investment 
+Fund Governance Syste
+m\node_modules\hardha
+t\src\internal\core\r
+untime-environment.ts
+:351:14)
